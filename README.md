@@ -2,8 +2,8 @@
 
 An end-to-end, self-hosted **n8n** automation pipeline that ingests job descriptions from Google Sheets, runs them through a multi-agent **Google Gemini** workflow to tailor a master CV against strict ATS and integrity rules, generates a formatted Google Doc/PDF in Google Drive, and logs the output link back into the tracker.
 
-![Workflow Architecture](./workflow-screenshot.png)
-*(Tip: Upload a screenshot of your n8n canvas named `workflow-screenshot.png` to this repo so it renders here.)*
+<img width="1472" height="535" alt="image" src="https://github.com/user-attachments/assets/e8bf10d8-c4c4-46c2-8d68-5e0151bf70bc" />
+
 
 ---
 
